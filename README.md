@@ -25,7 +25,7 @@ Both portals come in Arabic (right to left) and English.
 You need the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0).
 
 ```bash
-cd graduate-apply/src/Aasu.GraduateApply
+cd src/Aasu.GraduateApply
 dotnet run --launch-profile http
 ```
 
