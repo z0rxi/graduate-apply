@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Aasu.GraduateApply/Aasu.GraduateApply.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Aasu.GraduateApply.Tests/Aasu.GraduateApply.Tests.csproj" />
+  </Folder>
+</Solution>
