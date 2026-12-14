@@ -57,7 +57,6 @@ Fonts load from Google Fonts, so the browser needs an internet connection.
 ## Run the tests
 
 ```bash
-cd graduate-apply
 dotnet test
 ```
 
